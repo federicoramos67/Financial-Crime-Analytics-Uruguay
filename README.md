@@ -1,12 +1,12 @@
-# Financial Crime Analytics | Uruguay
+# Reportes de operaciones sospechosas | Uruguay en datos
 
-**Inteligencia financiera y respuesta judicial · 2021–2025**
+**¿Qué diferencia hay entre reportar una operación y demostrar un delito? · 2021–2025**
 
 ¿Qué cambia cuando aumentan los reportes de operaciones sospechosas, pero disminuyen las remisiones a Fiscalía? Este estudio examina cifras oficiales uruguayas sin confundir una alerta con un delito probado.
 
 ![Evolución de reportes y remisiones](assets/01-reportes-remisiones.png)
 
-Los reportes pasaron de **816 a 1.080 (+32,35%)** entre 2021 y 2025; los casos remitidos pasaron de **22 a 8 (−63,64%)**. El contraste invita a investigar cambios en volumen, composición y criterios de procesamiento, pero los totales no permiten atribuir causalidad ni medir eficiencia sin información longitudinal.
+Los reportes pasaron de **816 a 1.080 (+32,35%)** entre 2021 y 2025; los casos remitidos pasaron de **22 a 8 (−63,64%)**. Un reporte es una alerta que merece análisis, no una prueba de un delito. Estas cifras no explican por qué cambiaron las remisiones ni permiten medir la eficacia del sistema.
 
 ![Personas condenadas](assets/02-condenas.png)
 
@@ -32,8 +32,12 @@ No se usan datos sintéticos como evidencia. Este análisis no identifica person
 
 ### Serie
 
-Parte de una serie de análisis de datos públicos uruguayos. Estudio complementario: [Análisis PEP Uruguay](https://github.com/federicoramos67/Analisis-PEP-Uruguay).
+**Uruguay en datos** · Serie de análisis exploratorios con información oficial.
+
+- [Personas políticamente expuestas](https://github.com/federicoramos67/Analisis-PEP-Uruguay)
+- [Compras públicas y proveedores](https://github.com/federicoramos67/Compras-Publicas-Uruguay)
+- [Comercio exterior](https://github.com/federicoramos67/Comercio-Exterior-Uruguay)
 
 ### Autor
 
-Federico Ramos · [GitHub](https://github.com/federicoramos67)
+Federico Ramos · Administrativo y analista de datos junior · [GitHub](https://github.com/federicoramos67). Análisis con Python y apoyo de IA; interés en prevención de delitos financieros.

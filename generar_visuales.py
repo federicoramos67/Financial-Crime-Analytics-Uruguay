@@ -21,7 +21,7 @@ def fmt(n): return f'{n:,}'.replace(',','.')
 def base(title,subtitle):
     im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im)
     d.rectangle((0,0,12,H),fill=BLUE)
-    txt(d,55,35,'FINANCIAL CRIME ANALYTICS  /  URUGUAY',19,BLUE,True)
+    txt(d,55,35,'URUGUAY EN DATOS  /  REPORTES Y JUSTICIA',19,BLUE,True)
     txt(d,55,78,title,43,WHITE,True)
     txt(d,55,139,subtitle,24,MUTED)
     return im,d
@@ -49,7 +49,7 @@ def render():
     im,d=base('Más reportes, menos remisiones a Fiscalía','Los dos indicadores se mueven en direcciones opuestas en el quinquenio.')
     panel(d,55,205,632,470,yrs,[r['ros_total'] for r in rows],'Reportes recibidos',BLUE,1200,f"+{m['ros_change_pct']:.1f}%")
     panel(d,713,205,632,470,yrs,[r['referrals'] for r in rows],'Casos remitidos',GOLD,25,f"{m['referrals_change_pct']:.1f}%")
-    footer(d,'No es una tasa de conversión: reportes y casos no forman una misma cohorte.')
+    footer(d,'No sabemos si los casos remitidos provienen de los reportes del mismo año.')
     im.save(out/'01-reportes-remisiones.png')
     im,d=base('Una condena no es un reporte','La estadística judicial cuenta personas; la inteligencia financiera cuenta reportes.')
     panel(d,55,205,1290,470,yrs,[r['persons_convicted'] for r in rows],'Personas condenadas por lavado de activos',BLUE,16,'')
